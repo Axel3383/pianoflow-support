@@ -1,45 +1,95 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>PianoFlow - Politique de confidentialité</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — PianoFlow</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; max-width: 700px; margin: 40px auto; padding: 0 20px; color: #333; }
-  h1 { color: #5e35b1; }
-  h2 { color: #444; margin-top: 30px; }
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 24px; line-height: 1.6; color: #1a1a1a; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e6; background: #121212; } a { color: #6db3ff; } table, th, td { border-color: #333 !important; } }
+  h1 { font-size: 1.7rem; } h2 { font-size: 1.25rem; margin-top: 2rem; border-bottom: 1px solid #ddd; padding-bottom: 4px; }
+  table { border-collapse: collapse; width: 100%; margin: 1rem 0; font-size: 0.95rem; }
+  th, td { border: 1px solid #ddd; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: rgba(127,127,127,0.1); }
+  .updated { color: #888; font-size: 0.9rem; }
+  code { background: rgba(127,127,127,0.15); padding: 1px 5px; border-radius: 4px; }
 </style>
 </head>
 <body>
 <h1>Politique de confidentialité — PianoFlow</h1>
-<p><em>Dernière mise à jour : 8 avril 2026</em></p>
+<p class="updated">Dernière mise à jour : 21 mai 2026</p>
 
-<h2>1. Données collectées</h2>
-<p>PianoFlow peut collecter les informations suivantes :</p>
+<p>La présente politique décrit comment l'application <strong>PianoFlow</strong> (« l'Application ») collecte et traite vos données personnelles, conformément au Règlement Général sur la Protection des Données (RGPD, UE 2016/679).</p>
+
+<h2>1. Responsable du traitement</h2>
 <ul>
-  <li>Adresse e-mail et nom (si vous créez un compte)</li>
-  <li>Données de progression dans les cours et exercices</li>
-  <li>Données audio enregistrées localement pour la détection des notes (non transmises à des serveurs tiers)</li>
+  <li><strong>Éditeur :</strong> Axel Prouheze</li>
+  <li><strong>Forme juridique :</strong> Entrepreneur individuel (micro-entreprise)</li>
+  <li><strong>SIRET :</strong> en cours d'attribution</li>
+  <li><strong>Adresse :</strong> 8 avenue Maryse Bastié, 33520 Bruges, France</li>
+  <li><strong>Directeur de la publication :</strong> Axel Prouheze</li>
+  <li><strong>Contact :</strong> <a href="mailto:pianoflowapp@gmail.com">pianoflowapp@gmail.com</a></li>
+  <li><strong>Contact RGPD / DPO :</strong> <a href="mailto:pianoflowapp@gmail.com">pianoflowapp@gmail.com</a></li>
 </ul>
 
-<h2>2. Utilisation des données</h2>
-<p>Les données sont utilisées uniquement pour :</p>
+<h2>2. Données collectées, finalités et bases légales</h2>
+<p>PianoFlow ne pratique <strong>aucun suivi publicitaire</strong> et ne partage vos données avec aucun courtier de données.</p>
+<table>
+  <tr><th>Donnée</th><th>Finalité</th><th>Base légale</th></tr>
+  <tr><td>Nom / pseudo</td><td>Compte, affichage dans le classement</td><td>Exécution du contrat</td></tr>
+  <tr><td>Adresse e-mail</td><td>Création de compte, authentification, communications de service</td><td>Exécution du contrat</td></tr>
+  <tr><td>Identifiant utilisateur</td><td>Rattachement de vos données, fonctionnement, statistiques agrégées</td><td>Exécution du contrat / intérêt légitime</td></tr>
+  <tr><td>Audio du piano (microphone)</td><td>Détection des notes en temps réel</td><td>Consentement — <strong>traitement local uniquement, jamais envoyé au cloud</strong></td></tr>
+  <tr><td>Contenu utilisateur (morceaux, transcriptions, pochettes)</td><td>Bibliothèque personnelle et synchronisation optionnelle</td><td>Exécution du contrat</td></tr>
+  <tr><td>Historique d'achats (abonnement)</td><td>Gestion de l'abonnement via Apple</td><td>Exécution du contrat</td></tr>
+  <tr><td>Interactions produit (sessions, progression)</td><td>Suivi de progression, amélioration</td><td>Intérêt légitime</td></tr>
+  <tr><td>Données de plantage / performance</td><td>Diagnostic stabilité / performance</td><td>Consentement</td></tr>
+  <tr><td>Jeton de notification (FCM)</td><td>Rappels et notifications</td><td>Intérêt légitime</td></tr>
+</table>
+<p>Le microphone n'est utilisé que pendant les exercices de détection acoustique, et le flux audio est analysé <strong>localement</strong> sur votre appareil.</p>
+<p><strong>Coach IA :</strong> le Coach IA fonctionne <strong>entièrement en local sur l'appareil</strong>. Aucune donnée n'est transmise à un service d'intelligence artificielle tiers.</p>
+
+<h2>3. Sous-traitants et destinataires</h2>
+<table>
+  <tr><th>Sous-traitant</th><th>Rôle</th><th>Localisation</th></tr>
+  <tr><td>Apple Inc.</td><td>App Store, Sign in with Apple, notifications APNs, facturation</td><td>États-Unis</td></tr>
+  <tr><td>Supabase Inc.</td><td>Authentification, base de données, stockage</td><td>Union européenne (eu-central-1)</td></tr>
+  <tr><td>Google LLC (Firebase)</td><td>Notifications (FCM), configuration distante, et — sur consentement — analytics et stabilité</td><td>États-Unis</td></tr>
+</table>
+<p>Les transferts hors UE éventuels sont encadrés par les clauses contractuelles types de la Commission européenne. PianoFlow ne vend pas vos données.</p>
+
+<h2>4. Durées de conservation</h2>
 <ul>
-  <li>Gérer votre compte et votre progression</li>
-  <li>Améliorer l'expérience d'apprentissage</li>
+  <li><strong>Audio brut :</strong> non conservé (traitement local).</li>
+  <li><strong>Sessions / progression :</strong> 12 mois après la dernière activité, puis suppression ou anonymisation.</li>
+  <li><strong>Profil et compte :</strong> jusqu'à la suppression du compte.</li>
+  <li><strong>Diagnostic (crash/performance) :</strong> durée limitée fixée par le prestataire.</li>
 </ul>
 
-<h2>3. Partage des données</h2>
-<p>Nous ne vendons pas et ne partageons pas vos données personnelles avec des tiers, sauf lorsque cela est requis par la loi.</p>
+<h2>5. Vos droits (articles 15 à 22 du RGPD)</h2>
+<ul>
+  <li><strong>Accès / portabilité :</strong> export de toutes vos données au format JSON depuis l'Application (Réglages → Sauvegarde cloud → « Exporter mes données »).</li>
+  <li><strong>Rectification :</strong> depuis les réglages du compte.</li>
+  <li><strong>Effacement :</strong> depuis l'Application (Réglages → « Supprimer mon compte »).</li>
+  <li><strong>Opposition / limitation :</strong> par e-mail au contact ci-dessus.</li>
+  <li><strong>Retrait du consentement :</strong> à tout moment pour les statistiques et le diagnostic.</li>
+</ul>
+<p>Délai de réponse : 1 mois maximum.</p>
 
-<h2>4. Sécurité</h2>
-<p>Vos données sont stockées de manière sécurisée. Les données audio sont traitées localement sur votre appareil et ne sont pas envoyées vers des serveurs extérieurs.</p>
+<h2>6. Réclamation</h2>
+<p>Vous pouvez introduire une réclamation auprès de la CNIL : <a href="https://www.cnil.fr">https://www.cnil.fr</a> (3 Place de Fontenoy, 75007 Paris).</p>
 
-<h2>5. Suppression des données</h2>
-<p>Vous pouvez demander la suppression de votre compte et de vos données à tout moment en nous contactant à <a href="mailto:pianoflowapp@gmail.com">pianoflowapp@gmail.com</a>.</p>
+<h2>7. Sécurité</h2>
+<p>Les communications sont chiffrées (HTTPS/TLS). L'accès aux données est restreint par des règles d'autorisation au niveau de la base (RLS) et une authentification par jeton. L'intégrité des appels au backend est renforcée par App Check.</p>
 
-<h2>6. Contact</h2>
-<p>Pour toute question concernant cette politique, contactez-nous :<br>
-<a href="mailto:pianoflowapp@gmail.com">pianoflowapp@gmail.com</a></p>
+<h2>8. Mineurs</h2>
+<p>PianoFlow n'est pas destinée aux enfants de moins de 15 ans (âge du consentement numérique en France). Aucune collecte intentionnelle de données de mineurs sous cet âge n'est réalisée.</p>
+
+<h2>9. Modifications</h2>
+<p>Cette politique peut être mise à jour ; la date de dernière mise à jour figure en tête.</p>
+
+<p><a href="terms.html">Conditions Générales d'Utilisation →</a></p>
 </body>
 </html>
